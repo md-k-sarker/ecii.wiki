@@ -74,5 +74,5 @@ this ontology and play with it.
 Visualization of this ontology:
 <div align="center">
     <img src="https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027-owl-visualization.png"
-     alt="ADE_train_00012027-owl-visualization" width="70%" width="auto">
+     alt="ADE_train_00012027-owl-visualization" width="90%" width="auto">
 </div>
