@@ -34,20 +34,31 @@ entity information in a CSV file. See the [CSV file created](https://github.com/
 from this example.
 
 ECII parameter to create ontology:
+Just entity and their type:
 ```
 -o [entityCsvFilePath, entityColumnName, usePrefixForIndivCreation, 
        indivPrefix, assignTypeUsingSameEntity, ontoIRI, 
        providingEntityFullName, delimiter]
+```
 
-or
-
+Entity, their type and object-property
+```
 -o [entityCsvFilePath, indivColumnName, typeColumnName,  
        usePrefixForIndivCreation, indivPrefix, ontoIRI,  
        providingEntityFullName, delimeter, objPropName]
 
+```
 
+Details of the parameters:
+```
 entityCsvFilePath         : path of the CSV file, required.
-entityColumnName          : header name of the column of csv file, required.
+entityColumnName          : header/column name of the entity column of csv file, required.
+indivColumnName           : header/column name of the individual column of csv file,
+                            required. This is same as entityColumnName when entity  
+                            creation only option is used. 
+typeColumnName            : header/column name of the types column of csv file,
+                            required. Number of row for this column must be same,  
+                            with number of row of indivColumnName column. 
 usePrefixForIndivCreation : boolean, true or false, required.
 indivPrefix               : if usePrefixForIndivCreation is true then it's 
                             required, otherwise it's optional.
@@ -61,6 +72,8 @@ providingEntityFullName   : boolean, true or false, required. If true,
                             otherwise will use the ontoIRI as prefix.
 delimeter                 : character between the prefix and suffix of the 
                             entity name.
+objPropName               : Name of the object-property. For example, imageContains.
+
 ``` 
 
 We can now give the parameters to ecii as:
