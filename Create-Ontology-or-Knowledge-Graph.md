@@ -59,6 +59,6 @@ and others...
 
 Visualization of this ontology:
 <div align="center">
-    <img src="https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027-owl-visualization"
-     alt="ADE_train_00012027.jpg" width="50%" width="auto">
+    <img src="https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027-owl-visualization.png"
+     alt="ADE_train_00012027-owl-visualization.png" width="50%" width="auto">
 </div>
