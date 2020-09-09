@@ -24,15 +24,14 @@ This image has [attributes](https://github.com/md-k-sarker/ecii/blob/master/exam
 | 006 | 0 | 0 | snow | snow | 
 
 
-From there, we want to create individuals of sky, mountain, snow, etc.  
-and also assert their types. 
+From there, we want to create individuals of sky, mountain, snow, etc. and  
+also assert their types. A specific example, we want to say there exists an  
+individual of category mountain. From ontological point of view it is  
+`indiv_mountain is an entity and indiv_mountain has type mountain.`  
 
-For example, we want to say indiv_mountain is an entity and  
-indiv_mountain has type mountain.  
-ECII can create those entities automatically.  
-For that, we need to keep the entity information in a CSV file.   
-See the CSV [file](https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027.csv)
-created from this example.
+ECII can create those entities automatically. For that, we need to keep the  
+entity information in a CSV file. See the [CSV file created](https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027.csv)  
+from this example.
 
 ECII parameter to create ontology:
 ```
