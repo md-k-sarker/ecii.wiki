@@ -34,7 +34,8 @@ See the create CSV [file](https://github.com/md-k-sarker/ecii/blob/master/exampl
 
 ECII parameter to create ontology:
 
-```-o [entityCsvFilePath, entityColumnName, usePrefixForIndivCreation, 
+```
+-o [entityCsvFilePath, entityColumnName, usePrefixForIndivCreation, 
        indivPrefix, assignTypeUsingSameEntity, ontoIRI, 
        providingEntityFullName, delimiter]
 
@@ -56,13 +57,15 @@ delimeter                 : character between the prefix and suffix of the
 ``` 
 
 We can give the parameters as:
-```-o examples/images/ADE_train_00012027.csv Raw_name true indiv_ 
-      true http://www.daselab.org/test false #```
+```
+-o examples/images/ADE_train_00012027.csv Raw_name true 
+indiv_ true http://www.daselab.org/test false # 
+```
 
 This will create individuals and concepts as:
-```http://www.daselab.org/test#indiv_mountain 
-                 rdf:type 
-                 http://www.daselab.org/test#mountain```
+```
+http://www.daselab.org/test#indiv_mountain rdf:type http://www.daselab.org/test#mountain
+```
 and others...
 
 [Download](https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027.owl) 
