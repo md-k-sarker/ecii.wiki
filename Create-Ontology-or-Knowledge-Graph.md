@@ -1,8 +1,6 @@
-Sometimes it's needed to create ontology on the fly to do the data analysis. 
-
+## Text to Ontology
 Let's see how we can easily create an ontology from raw text.
 
-We want to analyze [ADE20K](https://groups.csail.mit.edu/vision/datasets/ADE20K/) data.  
 Take an example of a [mountain](http://groups.csail.mit.edu/vision/datasets/ADE20K/browse.php/?dirname=training/m/mountain/) 
 picture from the [ADE20K](https://groups.csail.mit.edu/vision/datasets/ADE20K/) dataset. 
 
@@ -10,7 +8,6 @@ picture from the [ADE20K](https://groups.csail.mit.edu/vision/datasets/ADE20K/) 
     <img src="https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027.jpg"
      alt="ADE_train_00012027.jpg" width="50%" width="auto">
 </div>
-
 
 
 This image has [attributes](https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027_atr.txt): 
@@ -24,10 +21,13 @@ This image has [attributes](https://github.com/md-k-sarker/ecii/blob/master/exam
 | 006 | 0 | 0 | snow | snow | 
 
 
-From there, we want to create individuals of sky, mountain, snow, etc. and  
+We want an ontology to describe the attributes of this image.  
+That means we need to create individuals of sky, mountain, snow, etc. and  
 also assert their types. A specific example, we want to say there exists an  
-individual of category mountain. From ontological point of view it is  
+individual of category mountain. From ontological point of view, it is  
 `indiv_mountain is an entity and indiv_mountain has type mountain.`  
+Here prefix indiv_ is just shown to differentiate the individual and  
+their type.  
 
 ECII can create those entities automatically. For that, we need to keep the  
 entity information in a CSV file. See the [CSV file created](https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027.csv)  
