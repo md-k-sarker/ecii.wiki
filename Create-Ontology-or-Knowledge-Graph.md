@@ -39,6 +39,12 @@ ECII parameter to create ontology:
        indivPrefix, assignTypeUsingSameEntity, ontoIRI, 
        providingEntityFullName, delimiter]
 
+or
+
+-o [entityCsvFilePath, indivColumnName, typeColumnName,  
+       usePrefixForIndivCreation, indivPrefix, ontoIRI,  
+       providingEntityFullName, delimeter, objPropName]
+
 
 entityCsvFilePath         : path of the CSV file, required.
 entityColumnName          : header name of the column of csv file, required.
