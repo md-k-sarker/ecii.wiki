@@ -60,9 +60,9 @@ We can give the parameters as:
       true http://www.daselab.org/test false #```
 
 This will create individuals and concepts as:
-`http://www.daselab.org/test#indiv_mountain 
+```http://www.daselab.org/test#indiv_mountain 
                  rdf:type 
-                 http://www.daselab.org/test#mountain`
+                 http://www.daselab.org/test#mountain```
 and others...
 
 [Download](https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027.owl) 
@@ -71,5 +71,5 @@ this ontology and play with it.
 Visualization of this ontology:
 <div align="center">
     <img src="https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027-owl-visualization.png"
-     alt="ADE_train_00012027-owl-visualization.png" width="50%" width="auto">
+     alt="ADE_train_00012027-owl-visualization" width="50%" width="auto">
 </div>
