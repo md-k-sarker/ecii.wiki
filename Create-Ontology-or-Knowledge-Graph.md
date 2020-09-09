@@ -39,6 +39,11 @@ ECII parameter to create ontology:
        indivPrefix, assignTypeUsingSameEntity, ontoIRI, 
        providingEntityFullName, delimiter]
 
+or
+
+-o [entityCsvFilePath, indivColumnName, typeColumnName, outputOntoIRI, 
+       providingEntityFullName, delimeter, objPropColumnName]
+
 entityCsvFilePath         : path of the CSV file, required.
 entityColumnName          : header name of the column of csv file, required.
 usePrefixForIndivCreation : boolean, true or false, required.
@@ -54,6 +59,9 @@ providingEntityFullName   : boolean, true or false, required. If true,
                             otherwise will use the ontoIRI as prefix.
 delimeter                 : character between the prefix and suffix of the 
                             entity name.
+objPropColumnName         : if we want to create relation between entities. 
+                            This will create object property and relate with
+                            entities of column indivColumnName.
 ``` 
 
 We can now give the parameters to ecii as:
