@@ -83,18 +83,15 @@ If we want to create only entity and their type, we can give the parameters to e
 indiv_ true http://www.daselab.org/test false # 
 ```
 
-This will create axioms (individuals and concepts) as:
+This will create axioms related to mountain as:
 ```
     <owl:Thing rdf:about="http://www.daselab.org/test#indiv_mountain">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://www.daselab.org/test#mountain"/>
     </owl:Thing>
     
-    and others
 ```
-and all others...
-
-[Download](https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027.owl) 
+and all others. [Download](https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027.owl) 
 this ontology and play with it.
 
 
@@ -107,7 +104,7 @@ ECII can create these axioms automatically.
 true indiv_ http://www.daselab.org/test false # imageContains
 ```
 
-Axioms:
+This will create axioms related to mountain as:
 ```
     <owl:NamedIndividual rdf:about="http://www.daselab.org/test#ADE_train_00012027">
         <imageContains rdf:resource="http://www.daselab.org/test#indiv_ground"/>
@@ -121,7 +118,6 @@ Axioms:
         <rdf:type rdf:resource="http://www.daselab.org/test#Mountain"/>
     </owl:Thing>
 
-    and others
 ```
-[Download](https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027_with_obj_prop.owl) 
+and others. [Download](https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027_with_obj_prop.owl) 
 this ontology and play with it.
