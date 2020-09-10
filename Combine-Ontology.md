@@ -21,8 +21,6 @@ outputOntologyIRI        : output ontology IRI, optional.
 ```
 
 
-## Example
-Let'c combine 
 
 
 #### Future plan
