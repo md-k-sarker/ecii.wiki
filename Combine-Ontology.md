@@ -17,7 +17,7 @@ outputOntologyIRI        : output ontology IRI, optional.
                            if this is not-given/null then IRI will be taken  
                            from the last ontology. As visiting path in java  
                            is not in any specific order, last ontology is  
-                           also random.
+                           also random, so as the outputOntologyIRI.
 ```
 
 
