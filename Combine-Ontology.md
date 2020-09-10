@@ -20,7 +20,10 @@ outputOntologyIRI        : output ontology IRI, optional.
                            also random, so as the outputOntologyIRI.
 ```
 
-
+Example
+Input ontologies, output ontology after combining is in 
+https://github.com/md-k-sarker/ecii/tree/master/ecii/ecii/src/test/resources/expr_types/onto_combiner_test 
+directory
 
 
 #### Future plan
