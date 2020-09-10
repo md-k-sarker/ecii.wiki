@@ -33,15 +33,15 @@ ECII can create those entities automatically. For that, we need to keep the
 entity information in a CSV file. See the [CSV file created](https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027.csv)  
 from this example.
 
-ECII parameter to create ontology:
-Just entity and their type:
+### ECII parameter to create ontology:
+#### Just entity and their type:
 ```
 -o [entityCsvFilePath, entityColumnName, usePrefixForIndivCreation, 
        indivPrefix, assignTypeUsingSameEntity, ontoIRI, 
        providingEntityFullName, delimiter]
 ```
 
-Entity, their type and object-property
+#### Entity, their type and object-property
 ```
 -o [entityCsvFilePath, indivColumnName, typeColumnName,  
        usePrefixForIndivCreation, indivPrefix, ontoIRI,  
@@ -49,7 +49,7 @@ Entity, their type and object-property
 
 ```
 
-Details of the parameters:
+#### Details of the parameters:
 ```
 entityCsvFilePath         : path of the CSV file, required.
 entityColumnName          : header/column name of the entity column of csv file, required.
