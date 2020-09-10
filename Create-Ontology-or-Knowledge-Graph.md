@@ -24,7 +24,7 @@ This image has [attributes](https://github.com/md-k-sarker/ecii/blob/master/exam
 We want an ontology to describe the attributes of this image.  
 That means we need to create individuals of sky, mountain, snow, etc. and  
 also assert their types. A specific example, we want to say there exists an  
-individual of category mountain. From ontological point of view, it is  
+object of category mountain. From ontological point of view, it is  
 `indiv_mountain is an entity and indiv_mountain has type mountain.`  
 Here prefix indiv_ is just shown to differentiate the individual and  
 their type.  
@@ -76,7 +76,8 @@ objPropName               : Name of the object-property. For example, imageConta
 
 ``` 
 
-We can now give the parameters to ecii as:
+## Entity and their type only
+If we want to create only entity and their type, we can give the parameters to ecii as:
 ```
 -o examples/images/ADE_train_00012027.csv Raw_name true 
 indiv_ true http://www.daselab.org/test false # 
@@ -96,3 +97,30 @@ Visualization of this ontology:
     <img src="https://github.com/md-k-sarker/ecii/blob/master/examples/images/ADE_train_00012027-owl-visualization.png"
      alt="ADE_train_00012027-owl-visualization" width="90%" width="auto">
 </div>
+
+
+## Entity, their type and object-property
+What if we want to say that, this image has mountain object and that object  
+is of type mountain, we need to create some axioms manually. 
+ECII can create these axioms automatically.
+```
+-o /examples/images/ADE_train_00012027.csv Raw_name Type_name  
+true indiv_ http://www.daselab.org/test false # imageContains
+```
+
+Axioms:
+```
+    <owl:NamedIndividual rdf:about="http://www.daselab.org/test#ADE_train_00012027">
+        <imageContains rdf:resource="http://www.daselab.org/test#indiv_ground"/>
+        <imageContains rdf:resource="http://www.daselab.org/test#indiv_mountain"/>
+        <imageContains rdf:resource="http://www.daselab.org/test#indiv_sky"/>
+        <imageContains rdf:resource="http://www.daselab.org/test#indiv_snow"/>
+    </owl:NamedIndividual>
+
+    <owl:Thing rdf:about="http://www.daselab.org/test#indiv_mountain">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://www.daselab.org/test#Mountain"/>
+    </owl:Thing>
+
+    and others
+```
