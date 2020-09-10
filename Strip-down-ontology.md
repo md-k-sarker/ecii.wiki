@@ -42,3 +42,8 @@ typeColumnName    : column/header name which contains the type (class) of the en
                     create direct row mapping of entities of column indivColumnName with typeColumnName.
 outputOntoIRI     : output ontology IRI, optional.
 ```
+
+
+### Example
+Example ontology, csv file and output ontology after stripping is in 
+https://github.com/md-k-sarker/ecii/tree/master/ecii/ecii/src/test/resources/expr_types/strip_down_test directory
