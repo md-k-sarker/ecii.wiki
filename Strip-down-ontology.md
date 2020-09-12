@@ -8,7 +8,7 @@ ECII can do this automatically.
 
 ### ECII parameters to strip down
 ```
--s -[obj/type] [inputOntoPath, entityCsvFilePath, indivColumnName, 
+-s [-obj/type] [inputOntoPath, entityCsvFilePath, indivColumnName, 
                 objPropColumnName/typeColumnName, outputOntoIRI] 
 
 if the 2nd parameter is -obj then, ecii will infer 6th parameter as objPropColumnName.
