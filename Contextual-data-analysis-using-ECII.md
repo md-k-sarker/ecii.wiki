@@ -1,6 +1,6 @@
 ECII can generate explanation/rules which can differentiate 2 sets (positive vs negative) of entities. This uses the concept induction algorithm. 
 
-Steps to get explanation from ECII:
+### Steps to get explanation from ECII:
 1. Create ontology (knowledge graph) of each images, using the attributes of the images. Follow the instructions: 
 https://github.com/md-k-sarker/ecii/wiki/Create-Ontology-or-Knowledge-Graph
 
@@ -29,45 +29,27 @@ Be careful to look on the full-name of the entities. For example, http://www.abc
    -e -b directory_of_config_files
 ```
 
-#### Config file options (optional parameters are to tune ECII algorithm):
-        // default namespace
-        namespace : required 
+### Config file required parameters 
 
-        // K1/negExprTypeLimit, limit of number of concepts in a negative expression of a hornClause
-        conceptLimitInNegExpr : integer, optional, default 3
+    // default namespace
+    namespace : required 
 
-        // K2/hornClauseLimit
-        hornClauseLimit : integer, optional, default 3
+    // declare some prefixes to use as abbreviations
+    prefixes : map/dictionary, required 
 
-        // K3/permutate/combination until this number of objectproperties
-        objPropsCombinationLimit: integer, optional, default 3
+    // knowledge source definition/owl_file_name
+    ks.fileName : string, required
 
-        // K5 select upto k5 hornClauses to make combination
-        hornClausesListMaxSize: integer, optional, default 50
+    // object properties to consider
+    objectProperties : map/dictinary, optional
 
-        // K6 select upto k6 candidate classes to make combination
-        candidateClassesListMaxSize: integer, optional, default 50
+    // positive examples
+    lp.positiveExamples : array, required
 
-        // declare some prefixes to use as abbreviations
-        prefixes : map/dictionary, required 
+    // negative examples
+    lp.negativeExamples : array, required 
 
-        // knowledge source definition/owl_file_name
-        ks.fileName : string, required
+#### To see all the tuning parameters visit: https://github.com/md-k-sarker/ecii/wiki/ECII-parameters
 
-        // reasoner name. possible is hermit and pellet. default is pellet
-        reasoner.reasonerImplementation : string, optional, default pellet
+> N.B: ECII parameters default value may not be suitable for your case. Try to change the values and see the results.
 
-        // object properties to consider
-        objectProperties : map/dictinary, optional
-
-        // remove common atomic types. Those types appeared in both positive and negative individuals 
-        removeCommonTypes: boolean, optional, default true.
-
-        // positive examples
-        lp.positiveExamples : array, required
-        // negative examples
-        lp.negativeExamples : array, required 
-
-
-## Example of a config file:
-    
