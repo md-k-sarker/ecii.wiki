@@ -29,7 +29,7 @@ directory
 #### Future plan
 We have plan to combine specific ontologies of a directory, by searching the .owl files
 ```
-c [outputPath, traversingRootPath, csvPath, csvColumnName, useFileNameExtender, fileNameExtender]
+-c [outputPath, traversingRootPath, csvPath, csvColumnName, useFileNameExtender, fileNameExtender]
 
 outputPath               : where the combined ontology will be saved.
 traversingRootPath       : parent directory for all input ontology. Ontology can  
