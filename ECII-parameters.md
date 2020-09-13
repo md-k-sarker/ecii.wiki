@@ -240,6 +240,13 @@ on the config file, optionally with a single line comment.
      * Boolean, Optional, Default: false
      */
     runPairwiseSimilarity = false
+    
+    /**
+    * Ontology (knowledge graph/background information) file path.
+    * .owl or .xml file is acceptable. 
+    * string, Required
+    */
+    ks.fileName
 
     /**
     * Set of positive entities/examples.
