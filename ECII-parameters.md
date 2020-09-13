@@ -289,5 +289,10 @@ These parameters can be given in configuration file (.config) to the program.
     negTypeMinCoverIndivsSize = 1
 
 
-**N.B: Config file parsing is done by Java.util.properties, which does not accept multiline comment, weird!!
-Just write the parameter=value on the config file, optionally with a single line comment**
+Just write the 
+```
+parameter=value
+``` 
+on the config file, optionally with a single line comment
+
+N.B: Config file parsing is done by Java.util.properties, which does not accept multiline comment, weird!!
