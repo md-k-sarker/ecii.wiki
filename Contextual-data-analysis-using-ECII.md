@@ -1,0 +1,23 @@
+ECII can generate explanation/rules which can differentiate 2 sets (positive vs negative) of entities. This uses the concept induction algorithm. 
+
+Steps to get explanation from ECII:
+1. Create ontology (knowledge graph) of each images, using the attributes of the images. Follow the instructions: 
+https://github.com/md-k-sarker/ecii/wiki/Create-Ontology-or-Knowledge-Graph
+
+2. Combine the newly create ontologies into a single ontology. Follow the instructions:
+https://github.com/md-k-sarker/ecii/wiki/Combine-Ontology
+
+3. Map the newly created ontology entities with the domain-knowledge entity. 
+    1. Select a domain-knowledge: Domain-knowledge is the background information where we have the extra information we want know. ECII system will use this domain-knowledge to produce various description of the positive set of the data. Domain-knowledge can be any real world information serialized into OWL/XML format. Example of domain-knowledge SUMO ontology, Wikipedia category hierarchy, DBpedia, YAGO etc.  
+
+    2. Map the entity: There are many mapping options between the entities of your newly created ontology and the domain-knowledge. It's a big area of research, some helpful link to investigate further: https://medium.com/@adriensieg/text-similarities-da019229c894, http://www.ontologymatching.org/ 
+
+        1. ECII has the default implementation of Levenshtein distance (same string) to map the entities. Combine your newly created ontology with the domain knowledge ontology, same as step 2. This will produce a single big ontology. 
+Be careful to look on the full-name of the entities. For example, http://www.abc.org#person is not the same entity as http://www.xyz.org#person. 
+
+4. Run the ECII system:
+``` 
+    Input: Ontology, positive entities, negative entities (negative is Optional).
+    Output: List of descriptions of positive entities.
+    Assertion: All positive and negative entities must exist in the ontology.
+```
