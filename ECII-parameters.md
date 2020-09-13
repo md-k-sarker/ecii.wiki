@@ -1,6 +1,14 @@
 ECII algorithm uses several tuning parameters and some required parameters to do data analysis. 
 These parameters can be given in configuration file (.config) to the program.
 
+Just write the 
+```
+parameter=value
+``` 
+on the config file, optionally with a single line comment. 
+
+**Parameters**
+
     /**
      * Ecii algorithm version.
      * There are 3 different versions of ecii algorithm
@@ -289,10 +297,4 @@ These parameters can be given in configuration file (.config) to the program.
     negTypeMinCoverIndivsSize = 1
 
 
-Just write the 
-```
-parameter=value
-``` 
-on the config file, optionally with a single line comment
-
-N.B: Config file parsing is done by Java.util.properties, which does not accept multiline comment, weird!!
+> N.B: Config file parsing is done by Java.util.properties, which does not accept multiline comment, weird!!
