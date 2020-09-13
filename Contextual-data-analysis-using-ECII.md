@@ -29,7 +29,7 @@ Be careful to look on the full-name of the entities. For example, http://www.abc
    -e -b directory_of_config_files
 ```
 
-#### Parameters:
+#### Config file options (optional parameters are to tune ECII algorithm):
         // default namespace
         namespace : required 
 
