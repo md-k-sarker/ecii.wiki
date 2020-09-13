@@ -11,13 +11,16 @@ Currently only .rdf or .owl file is searched for ontology.
 
 #### Details of the parameters:
 ```
--c                       : direct ecii to combine ontology
-inputOntologiesDirectory : directory where the input ontologies are kept
+-c                       : direct ecii to combine ontology.
+                           Required.
+inputOntologiesDirectory : directory where the input ontologies are kept.
+                           Required.
 outputOntologyIRI        : output ontology IRI, optional. 
                            if this is not-given/null then IRI will be taken  
                            from the last ontology. As visiting path in java  
                            is not in any specific order, last ontology is  
                            also random, so as the outputOntologyIRI.
+                           Optional.
 ```
 
 Example
@@ -32,11 +35,16 @@ We have plan to combine specific ontologies of a directory, by searching the .ow
 -c [outputPath, traversingRootPath, csvPath, csvColumnName, fileExtensionToSearch, useFileNameExtender, fileNameExtender]
 
 outputPath               : where the combined ontology will be saved.
+                           Required.
 traversingRootPath       : parent directory for all input ontology. Ontology can  
                            be in nested folder.
+                           Required.
 csvPath                  : path of the csv file.
-csvColumnName            : Header/Column name for the input ontologies. Entities of 
-                           this column will be the ontology names.
+                           Required.
+csvColumnName            : Header/Column name for the input ontologies. Entities 
+                           of this column (along with some modification) will be 
+                           searched for the ontology names.
+                           Required. 
 fileExtensionToSearch    : file extension to search, for example .jpg, .png etc. 
                            Required.
 useFileNameExtender      : Should ecii extend the file name. Boolean.
