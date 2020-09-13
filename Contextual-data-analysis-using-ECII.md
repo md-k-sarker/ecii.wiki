@@ -20,12 +20,19 @@ Be careful to look on the full-name of the entities. For example, http://www.abc
     Input: Ontology, positive entities, negative entities (negative is Optional).
     Output: List of descriptions of positive entities.
     Assertion: All positive and negative entities must exist in the ontology.
+
+    ECII takes a file (.config) as input. All the parameters should be written on the .config file. 
+    ECII will generate the results on the directory where .config file exist.
 ```
 
 ### ECII parameters to run concept induction
+ECII can run in 2 modes, either for single data analysis or multiple different data analysis.
+#### Single execution
 ```
    -e config_file
-    or
+```    
+#### Batch execution
+```
    -e -b directory_of_config_files
 ```
 
