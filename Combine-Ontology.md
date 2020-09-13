@@ -4,10 +4,13 @@ We can combine all ontologies of a directory.
 Currently only .rdf or .owl file is searched for ontology.
 
 ### ECII parameters to combine ontology
-#### Combine all ontologies of a directory 
+#### Parameter to combine all ontologies of a directory 
 ```
 -c [inputOntologiesDirectory, outputOntologyIRI]
 ```
+This will combine all the ontologies of the inputOntologiesDirectory, and
+save the output ontology as combined.owl on the inputOntologiesDirectory
+directory.
 
 #### Details of the parameters:
 ```
