@@ -54,7 +54,7 @@ ECII can run in 2 modes, either for single data analysis or multiple different d
     lp.positiveExamples : array, required
 
     // negative examples
-    lp.negativeExamples : array, required 
+    lp.negativeExamples : array, optional 
 
 #### To see all the tuning parameters visit: https://github.com/md-k-sarker/ecii/wiki/ECII-parameters
 
