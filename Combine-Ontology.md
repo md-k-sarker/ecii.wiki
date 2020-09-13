@@ -32,7 +32,8 @@ directory
 #### Future plan
 We have plan to combine specific ontologies of a directory, by searching the .owl files
 ```
--c [outputPath, traversingRootPath, csvPath, csvColumnName, fileExtensionToSearch, useFileNameExtender, fileNameExtender]
+-c [outputPath, traversingRootPath, csvPath, csvColumnName, fileExtensionToSearch, 
+    useFileNameExtender, fileNameExtender]
 
 outputPath               : where the combined ontology will be saved.
                            Required.
@@ -49,10 +50,12 @@ fileExtensionToSearch    : file extension to search, for example .jpg, .png etc.
                            Required.
 useFileNameExtender      : Should ecii extend the file name. Boolean.
                            Required.
-fileNameExtender         : extend the given filename with this name to search for the ontology file.
-                           For example, we may have file name as ADE_train_00012016.jpg and we are looking 
-                           for the corresponding ADE_train_00012016_mapped_with_wiki.owl ontology file,
-                           this will be _mapped_with_wiki. 
+fileNameExtender         : extend the given filename with this name to search for the 
+                           ontology file.
+                           For example, we may have file name as ADE_train_00012016.jpg 
+                           and we are looking for the corresponding 
+                           ADE_train_00012016_mapped_with_wiki.owl ontology file, this 
+                           will be _mapped_with_wiki. 
                            Required, if useFileNameExtender is true. 
                        
 ```
