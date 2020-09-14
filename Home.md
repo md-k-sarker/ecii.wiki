@@ -1,4 +1,4 @@
-Welcome to the ecii wiki!
+Welcome to the ECII wiki!
 
 # Tutorials
 
