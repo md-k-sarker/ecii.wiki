@@ -34,6 +34,8 @@ entity information in a CSV file. See the [CSV file created](https://github.com/
 from this example.
 
 ### ECII parameter to create ontology:
+ECII can create single ontology for each csv file or multiple ontology (1 ontology per row) based on the given arguments.
+### 1 ontology from 1 csv file
 #### Just entity and their type:
 ```
 -o [entityCsvFilePath, entityColumnName, usePrefixForIndivCreation, 
@@ -49,6 +51,14 @@ from this example.
 
 ```
 
+### Multiple ontolgies from 1 csv file (1 ontology per row)
+```
+-o [entityCsvFilePath, rowIdColumnName, indivColumnName, separator,   
+       usePrefixForIndivCreation, indivPrefix, ontoIRI,  
+       providingEntityFullName, delimeter, objPropName]
+```
+
+
 #### Details of the parameters:
 ```
 entityCsvFilePath         : path of the CSV file, required.
@@ -56,6 +66,7 @@ entityColumnName          : header/column name of the entity column of csv file,
 indivColumnName           : header/column name of the individual column of csv file,
                             required. This is same as entityColumnName when entity  
                             creation only option is used. 
+rowIdColumnName           : row ID of the column, this comun contains the individual names in each row. 
 typeColumnName            : header/column name of the types column of csv file,
                             required. Number of row for this column must be same,  
                             with number of row of indivColumnName column. 
@@ -72,6 +83,9 @@ providingEntityFullName   : boolean, true or false, required. If true,
                             otherwise will use the ontoIRI as prefix.
 delimeter                 : character between the prefix and suffix of the 
                             entity name.
+separator                 : character to separate multiple individuals, where each 
+                            individual will be used as object of the triple 
+                            rowID----objectProperty----object
 objPropName               : Name of the object-property. For example, imageContains.
 
 ``` 
