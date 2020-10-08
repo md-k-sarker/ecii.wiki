@@ -39,7 +39,7 @@ ECII can run in 2 modes, either for single data analysis or multiple different d
 ### Config file required parameters 
 
     // default namespace
-    namespace : required 
+    namespace : string, required 
 
     // declare some prefixes to use as abbreviations
     prefixes : map/dictionary, required 
@@ -47,11 +47,13 @@ ECII can run in 2 modes, either for single data analysis or multiple different d
     // knowledge source definition/owl_file_name
     ks.fileName : string, required
 
-    // object properties to consider
-    objectProperties : map/dictinary, optional
-
     // positive examples
     lp.positiveExamples : array, required
+
+
+#### To consider object properties and negative individuals ECII also needs these parameters
+    // object properties to consider
+    objectProperties : map/dictinary, optional
 
     // negative examples
     lp.negativeExamples : array, optional 
