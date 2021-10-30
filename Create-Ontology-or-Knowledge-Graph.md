@@ -64,9 +64,9 @@ ECII can create single ontology for each csv file or multiple ontology (1 ontolo
 entityCsvFilePath         : path of the CSV file, required.
 entityColumnName          : header/column name of the entity column of csv file, required.
 indivColumnName           : header/column name of the individual column of csv file,
-                            required. This is same as entityColumnName when entity  
-                            creation only option is used. 
-rowIdColumnName           : row ID of the column, this comun contains the individual names in each row. 
+                            required. This is same as entityColumnName when the 'entity  
+                            creation only' option is used. 
+rowIdColumnName           : row ID of the column, this column contains the individual names in each row. 
 typeColumnName            : header/column name of the types column of csv file,
                             required. Number of row for this column must be same,  
                             with number of row of indivColumnName column. 
