@@ -20,26 +20,34 @@ Currently using -obj is preferred.
 #### Details of the parameters:
 ```
 -s                : direct ecii to strip down ontology, required.
+
 -obj              : look for the relation/object-property column and use that to find objects
                     of triples. Subsequently keep all axioms related to given individuals and
                     object properties and all related objects. 
                     Example: indivColumnName column have individuals as indiv1, indiv2 etc,
                     objPropColumnName column has object property imageContains.
                     ontology have triples like,
-                    indiv1----imageContains---mountain1
-                    indiv1----rdf:type--------image
-                    mountain1-rdf:type--------mountain
+                    indiv1------imageContains---mountain1
+                    indiv1------rdf:type--------image
+                    mountain1---rdf:type--------mountain
                     specifying -obj will search objects of triples using imageContains relation
                     and keep all axioms related to this object also.
+
 -type             : search and keep the axioms related to the type of the individuals given in column
                     typeColumnName.
+
 inputOntoPath     : input ontology path, required.
+
 entityCsvFilePath : path of the csv file. Entities (which we are interested on) of the ontology are written
                     in a csv file. required.
+
 indivColumnName   : column/header name which contains the entities (individuals), required.
+
 objPropColumnName : column/header name which contains the relation (object properties), required.
+
 typeColumnName    : column/header name which contains the type (class) of the entities of column indivColumnName.
                     create direct row mapping of entities of column indivColumnName with typeColumnName.
+
 outputOntoIRI     : output ontology IRI, optional.
 ```
 
