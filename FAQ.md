@@ -9,7 +9,7 @@ See here for more: https://stackoverflow.com/questions/1565388/increase-heap-siz
 ### Q: Getting “java.lang.StackOverflowError” error?
 Ans: Increase the java call stack size using `-ea -Xss` 
 
-### Q: Whihc Java version it works?
+### Q: Which Java version it works?
 Ans: It is tested successfully to work with JDK 1.8 version
 
 ### Q: Which Maven version it works?
