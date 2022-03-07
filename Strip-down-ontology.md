@@ -19,7 +19,7 @@ Currently using -obj is preferred.
 
 #### Details of the parameters:
 ```
--s                : direct ecii to strip down ontology, required.
+-s                : direct ecii to strip down ontology, **required**.
 
 -obj              : look for the relation/object-property column and use that to find objects
                     of triples. Subsequently keep all axioms related to given individuals and
@@ -31,24 +31,24 @@ Currently using -obj is preferred.
                     indiv1------rdf:type--------image
                     mountain1---rdf:type--------mountain
                     specifying -obj will search objects of triples using imageContains relation
-                    and keep all axioms related to this object also.
+                    and keep all axioms related to this object also. **required**.
 
 -type             : search and keep the axioms related to the type of the individuals given in column
-                    typeColumnName.
+                    typeColumnName. **required**.
 
-inputOntoPath     : input ontology path, required.
+inputOntoPath     : input ontology path, **required**.
 
 entityCsvFilePath : path of the csv file. Entities (which we are interested on) of the ontology are written
-                    in a csv file. required.
+                    in a csv file. **required**.
 
-indivColumnName   : column/header name which contains the entities (individuals), required.
+indivColumnName   : column/header name which contains the entities (individuals), **required**.
 
-objPropColumnName : column/header name which contains the relation (object properties), required.
+objPropColumnName : column/header name which contains the relation (object properties), **required**.
 
 typeColumnName    : column/header name which contains the type (class) of the entities of column indivColumnName.
-                    create direct row mapping of entities of column indivColumnName with typeColumnName.
+                    create direct row mapping of entities of column indivColumnName with typeColumnName. **optional**
 
-outputOntoIRI     : output ontology IRI, optional.
+outputOntoIRI     : output ontology IRI, **required**.
 ```
 
 
