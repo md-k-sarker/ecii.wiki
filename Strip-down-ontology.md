@@ -13,7 +13,8 @@ ECII can do this automatically.
 
 if the 2nd parameter is -obj then, ecii will infer 6th parameter as objPropColumnName.
 otherwise if it is -type then, ecii will infer 6th parameter as typeColumnName.
-
+```
+```
 Currently using -obj is preferred.
 ```
 
